@@ -1,0 +1,4 @@
+# Add package IDs here, one per line
+# Example:
+com.northstar.gratitude
+# com.instagram.android
